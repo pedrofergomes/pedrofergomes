@@ -8,7 +8,7 @@ Sou programador apaixonado por resolver problemas reais através da tecnologia �
 
 ## 🚀 Case Principal: Engenho Nobre E-commerce
 
-> 🔗 **Aplicação Produzicda:** [engenhonobre.com.br](https://engenhonobre.com.br)
+> 🔗 **Aplicação Produzida:** [engenhonobre.com.br](https://engenhonobre.com.br)
 
 Como **Desenvolvedor de Software Freelancer**, fui o responsável técnico pela arquitetura, desenvolvimento completo (end-to-end), segurança e deploy da plataforma oficial de vendas online da **Engenho Nobre**. O sistema foi projetado do zero para operar em ambiente comercial real, automatizando o ciclo de compra desde a vitrine até a confirmação de pagamento e notificação do pedido.
 
